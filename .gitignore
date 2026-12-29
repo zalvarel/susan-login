@@ -1,0 +1,15 @@
+# Backups
+*.bak
+assets.bak/
+*.before-*
+
+# Temporary files
+*~
+*.swp
+*.swo
+*.tmp
+*.log
+.#*
+\#*\#
+.DS_Store
+Thumbs.db

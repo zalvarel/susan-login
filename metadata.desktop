@@ -1,0 +1,13 @@
+[SddmGreeterTheme]
+Name=Susan Login
+Description=Layar login Arch Linux dengan mode siang dan malam
+Author=Virney
+License=MIT
+Type=sddm-theme
+Version=1.0
+Screenshot=preview-day.png
+MainScript=Main.qml
+ConfigFile=theme.conf
+Theme-Id=susan-login
+Theme-API=2.0
+QtVersion=6
