@@ -1,4 +1,4 @@
-# Susan Login
+# Login
 
 An animated SDDM login theme for Arch Linux with a day and a night mode. It switches by the clock, or you can flip it by hand.
 
